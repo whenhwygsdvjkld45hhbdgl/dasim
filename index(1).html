@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>大司马脚本 · 官方主页</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Microsoft YaHei", sans-serif;
+  background: #080809;
+  color: #e0e0e0;
+  padding: 40px 20px;
+  line-height: 1.6;
+  position: relative;
+  min-height: 100vh;
+}
+
+#particles {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.card {
+  background: #111217;
+  border-radius: 20px;
+  padding: 32px;
+  margin-bottom: 24px;
+  border: 1px solid #1c1d24;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+  transition: all 0.3s ease;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 0.6s forwards;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card:hover {
+  border-color: #2b2d3a;
+}
+
+.hero {
+  text-align: center;
+  padding: 40px 32px;
+  animation-delay: 0.1s;
+}
+
+.hero h1 {
+  font-size: 42px;
+  font-weight: 700;
+  background: linear-gradient(90deg, #4f46e5, #a855f7, #ec4899);
+  -webkit-background-clip: text;
+  color: transparent;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  color: #888;
+  font-size: 16px;
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 18px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+h2::before {
+  content: "";
+  width: 4px;
+  height: 18px;
+  background: linear-gradient(180deg, #4f46e5, #a855f7);
+  border-radius: 2px;
+}
+
+.info-text {
+  color: #aaa;
+  font-size: 15px;
+}
+
+.game-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 10px;
+}
+
+.game {
+  background: #16171f;
+  border: 1px solid #1f2029;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 13px;
+  text-align: center;
+  color: #ccc;
+}
+
+.code-block {
+  background: #0c0d11;
+  border-radius: 12px;
+  padding: 20px;
+  font-family: Consolas, monospace;
+  font-size: 14px;
+  color: #d0d0d0;
+  border: 1px solid #1b1c23;
+  overflow-x: auto;
+}
+
+.btn {
+  display: block;
+  background: #16171f;
+  color: #e0e0e0;
+  text-decoration: none;
+  padding: 16px 20px;
+  border-radius: 12px;
+  margin-top: 12px;
+  text-align: center;
+  border: 1px solid #22242e;
+  transition: all 0.25s ease;
+  font-weight: 500;
+}
+
+.btn:hover {
+  background: #1a1c25;
+  border-color: #4f46e5;
+  color: #fff;
+}
+
+.card:nth-child(2) { animation-delay: 0.2s; }
+.card:nth-child(3) { animation-delay: 0.3s; }
+.card:nth-child(4) { animation-delay: 0.4s; }
+.card:nth-child(5) { animation-delay: 0.5s; }
+.card:nth-child(6) { animation-delay: 0.6s; }
+</style>
+</head>
+
+<body>
+
+<div id="particles"></div>
+
+<div class="container">
+
+  <div class="card hero">
+    <h1>大司马脚本</h1>
+    <p>稳定 · 安全 · 持续更新</p>
+  </div>
+
+  <div class="card">
+    <h2>脚本介绍</h2>
+    <div class="info-text">
+      大司马脚本创建于2023年<br>
+      主作者：大司马<br>
+      作者：小天<br>
+      售价：20 元永久卡
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>支持游戏</h2>
+    <div class="game-grid">
+      <div class="game">BF</div>
+      <div class="game">chin</div>
+      <div class="game">doors</div>
+      <div class="game">俄亥俄州</div>
+      <div class="game">海战</div>
+      <div class="game">种植花园</div>
+      <div class="game">隐藏或死亡</div>
+      <div class="game">盲射</div>
+      <div class="game">通缉</div>
+      <div class="game">自然灾害</div>
+      <div class="game">画我</div>
+      <div class="game">元素力量大亨</div>
+      <div class="game">恶魔学</div>
+      <div class="game">感染性微笑</div>
+      <div class="game">压力</div>
+      <div class="game">在超市生活一周</div>
+      <div class="game">幸运方块</div>
+      <div class="game">吃掉世界</div>
+      <div class="game">火箭发射器</div>
+      <div class="game">黑暗欺骗</div>
+      <div class="game">蜂群模拟器</div>
+      <div class="game">超级大力士模拟器</div>
+      <div class="game">提升模拟器</div>
+      <div class="game">汽车破坏</div>
+      <div class="game">彩虹朋友</div>
+      <div class="game">穷小子打工记</div>
+      <div class="game">终极战场</div>
+      <div class="game">殖民地</div>
+      <div class="game">战争大亨</div>
+      <div class="game">一路向西</div>
+      <div class="game">战斗勇士</div>
+      <div class="game">寻宝模拟器</div>
+      <div class="game">死亡球</div>
+      <div class="game">死铁轨</div>
+      <div class="game">森林中的99夜</div>
+      <div class="game">请捐赠</div>
+      <div class="game">枪战竞技场</div>
+      <div class="game">汽车经销大亨</div>
+      <div class="game">启示录</div>
+      <div class="game">破坏模拟器</div>
+      <div class="game">皮肤信奉者</div>
+      <div class="game">脑叶公司</div>
+      <div class="game">力量传奇</div>
+      <div class="game">矿井</div>
+      <div class="game">开战宇宙</div>
+      <div class="game">紧急汉堡</div>
+      <div class="game">建造一架飞机</div>
+      <div class="game">监狱人生</div>
+      <div class="game">极速传奇</div>
+      <div class="game">河北唐县</div>
+      <div class="game">伐木大亨</div>
+      <div class="game">躲避</div>
+      <div class="game">刀刃球</div>
+      <div class="game">成为乞丐</div>
+      <div class="game">餐厅大亨</div>
+      <div class="game">被遗弃</div>
+      <div class="game">暴力区</div>
+      <div class="game">植物大战脑红</div>
+      <div class="game">凹凸世界</div>
+      <div class="game">鱼</div>
+      <div class="game">巴掌模拟器</div>
+      <div class="game">超市无限生存</div>
+      <div class="game">墨水游戏</div>
+      <div class="game">驾驶汽车印尼(cdid)</div>
+      <div class="game">Nico的下一个机器人</div>
+      <div class="game">生存杀手</div>
+      <div class="game">格林威尔</div>
+      <div class="game">闪光</div>
+      <div class="game">锻造</div>
+      <div class="game">街头生活</div>
+      <div class="game">广州军区</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>执行脚本</h2>
+    <div class="code-block">
+script_key="这里输入你的卡密";<br>
+loadstring(game:HttpGet("https://api.luarmor.net/files/v4/loaders/db24a2c0dbc7d461dc649ecd8be3f090.lua"))()
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>购买咨询</h2>
+    <a class="btn" target="_blank" href="https://qm.qq.com/cgi-bin/qm/qr?k=3383348357">
+      QQ：3383348357（购买脚本）
+    </a>
+  </div>
+
+  <div class="card">
+    <h2>官方 QQ 群</h2>
+    <a class="btn" target="_blank" href="https://qm.qq.com/cgi-bin/qm/qr?k=794818500">主群：794818500（2000人）</a>
+    <a class="btn" target="_blank" href="https://qm.qq.com/cgi-bin/qm/qr?k=827283128">二群：827283128（2000人）</a>
+    <a class="btn" target="_blank" href="https://qm.qq.com/cgi-bin/qm/qr?k=1006551752">三群：1006551752（1000人）</a>
+    <a class="btn" target="_blank" href="https://qm.qq.com/cgi-bin/qm/qr?k=765857732">四群：765857732（500人）</a>
+  </div>
+
+</div>
+
+<script>
+const p = document.getElementById('particles');
+for (let i = 0; i < 50; i++) {
+  const dot = document.createElement('div');
+  dot.style.cssText = `
+    position: absolute;
+    width: ${Math.random() * 2 + 1}px;
+    height: ${Math.random() * 2 + 1}px;
+    background: rgba(120,110,255,0.3);
+    border-radius: 50%;
+    top: ${Math.random() * 100}%;
+    left: ${Math.random() * 100}%;
+    opacity: ${Math.random() * 0.5 + 0.2};
+  `;
+  p.appendChild(dot);
+}
+</script>
+
+</body>
+</html>
